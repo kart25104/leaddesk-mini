@@ -4,39 +4,29 @@
     "/": {
       "files": [
         "server/edge/chunks/node_modules_next_dist_0miv9qi._.js",
-        "server/edge/chunks/node_modules_@auth_core_0phm748._.js",
+        "server/edge/chunks/node_modules_@auth_core_1b_k9yo._.js",
         "server/edge/chunks/node_modules_jose_dist_webapi_058tx4m._.js",
-        "server/edge/chunks/node_modules_@prisma_client_063b9ak._.js",
-        "server/edge/chunks/node_modules_0fk42c6._.js",
-        "server/edge/chunks/[root-of-the-server]__18vwsw1._.js",
-        "server/edge/chunks/turbopack-node_modules_next_dist_esm_build_templates_edge-wrapper_1-s1vs1.js"
+        "server/edge/chunks/node_modules_0zf5v9w._.js",
+        "server/edge/chunks/[root-of-the-server]__1l9-c2z._.js",
+        "server/edge/chunks/turbopack-node_modules_next_dist_esm_build_templates_edge-wrapper_1e5d7hn.js"
       ],
       "name": "middleware",
       "page": "/",
-      "entrypoint": "server/edge/chunks/turbopack-node_modules_next_dist_esm_build_templates_edge-wrapper_1-s1vs1.js",
+      "entrypoint": "server/edge/chunks/turbopack-node_modules_next_dist_esm_build_templates_edge-wrapper_1e5d7hn.js",
       "matchers": [
         {
-          "regexp": "/:nextData(_next/data/[^/]{1,})?/admin{(\\.json|\\.rsc|\\.segments/.+\\.segment\\.rsc)}?",
-          "originalSource": "/admin"
-        },
-        {
-          "regexp": "/:nextData(_next/data/[^/]{1,})?/admin/login{(\\.json|\\.rsc|\\.segments/.+\\.segment\\.rsc)}?",
-          "originalSource": "/admin/login"
+          "regexp": "^/.*$",
+          "originalSource": "/:path*"
         }
       ],
-      "wasm": [
-        {
-          "name": "wasm_b1b6a44cda0ef428469235d0d537a6bf",
-          "filePath": "server/edge/chunks/node_modules__prisma_client_query_engine_bg_0athij3.wasm"
-        }
-      ],
+      "wasm": [],
       "assets": [],
       "env": {
         "__NEXT_BUILD_ID": "development",
         "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "uw/OGcNB7hvPeVPDhvBrfGDk31v70U/ooxxwKaWgHn0=",
-        "__NEXT_PREVIEW_MODE_ID": "b9f884b85737782c96ff05cdda58bbf9",
-        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "de1559b4c08206fdbfbcbf62f34894c95f6d0eab49297acd05012d83b045ce83",
-        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "56c7376f5c0d474bed21c95572cf62a479afdfd45cc1721fa879388d46f782f0"
+        "__NEXT_PREVIEW_MODE_ID": "3210df5b595e97e4b5d9fa4ba6d71f92",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "b2a23900a34e23c4776dd89179aedfd580d9d1924b4a4e57c5212d08c991575a",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "2e68b0722958028b506bbeb2b87f80c3a36cf69547a7fb26139900e31eae55a3"
       }
     }
   },
